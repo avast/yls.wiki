@@ -9,6 +9,8 @@ The whole process is divided into 2 parts:
 The goal of this step is to ensure you have yls installed on your machine.
 
 - you must ensure that you have a supported python version: **python 3.8+** :snake:
+- you must ensure that you have [requirements](https://github.com/VirusTotal/yara-python#installation) to install `yara-python`
+- you must ensure that you have [requirements](https://yaramod.readthedocs.io/en/latest/installation.html#requirements) to install `Yaramod` on Linux (Windows packages are pre-built wheels)
 
 ### Global installation - `yls` must be present in `PATH`
 
