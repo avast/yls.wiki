@@ -67,7 +67,10 @@ rare.
 
 ### [Vscode](https://code.visualstudio.com/)
 
-- TBD
+Install the following extension, depending on the used marketplace. You can search it directly from the Visual Studio Code UI.
+
+- [Visual Studio Code Marketplace](https://marketplace.visualstudio.com/items?itemName=avast-threatlabs-yara.vscode-yls)
+- [Open-vsx](https://open-vsx.org/extension/avast-threatlabs-yara/vscode-yls)
 
 ### [Vim](https://www.vim.org/)/[NeoVim](https://neovim.io/)
 
