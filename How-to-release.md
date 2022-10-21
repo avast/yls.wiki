@@ -1,13 +1,13 @@
 # This is temporary flow until we have GithubActions release setup
 
-1. Bump the version in pyproject.toml file
-1. Write the changes to CHANGELOG.md
-1. git add .
-1. git commit -m "Release v0.1.0"
-1. git tag -a v0.1.0 -m "Release v0.1.0"
-1. export PASS=???
-1. poetry publish --dry-run --build --username __token__ --password $PASS
-1. poetry publish --build --username __token__ --password $PASS
+1. Bump the version in `pyproject.toml` file
+1. Write the changes to `CHANGELOG.md`
+1. `git add .`
+1. `git commit -m "Release v0.1.0"`
+1. `git tag -a v0.1.0 -m "Release v0.1.0"`
+1. `export PASS=???`
+1. `poetry publish --dry-run --build --username __token__ --password $PASS`
+1. `poetry publish --build --username __token__ --password $PASS`
 
 
 
