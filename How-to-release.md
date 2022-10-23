@@ -4,6 +4,7 @@
 1. `git pull`
 1. `export PASS=???`
 1. Write the changes to `CHANGELOG.md`
+1. Bump the version in `yls/version.py` file
 1. Bump the version in `pyproject.toml` file
 1. Bump the version in `pytest-yls/pyproject.toml` file
 1. Bump the version in `plugins/yls-yara/pyproject.toml` file
