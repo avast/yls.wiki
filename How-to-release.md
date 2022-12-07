@@ -10,6 +10,7 @@
 1. Bump the version in `plugins/yls-yara/pyproject.toml` file
 1. Bump the version in `editors/vscode/package.json` file
 1. `poetry publish --build --username __token__ --password $PASS`
+1. Wait until new version of yls is published on the registry (this might take a few minutes). I usually run the following step until the yls is not updated to a correct (new) version
 1. `cd pytest-yls && poetry update yls`
 1. `poetry publish --build --username __token__ --password $PASS`
 1. `cd plugins/yls-yara && poetry update yls`
