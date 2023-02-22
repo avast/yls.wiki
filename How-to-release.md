@@ -27,6 +27,7 @@ yarn vsce package -o vscode-yls.vsix
 # Publish the package via web intreface for vscode marketplace
 export TOKEN=??? # fish: read -x TOKEN
 yarn ovsx publish vscode-yls.vsix -p $TOKEN
+cd ../..
 
 git add . && git status
 git commit -m "Release v0.1.0"
