@@ -5,6 +5,7 @@ git checkout master && git pull
 export PASS=??? # fish: read -x PASS
 
 # Write the changes to `CHANGELOG.md`
+vim CHANGELOG.md
 # Bump the version in `yls/version.py`, `pyproject.toml`, `pytest-yls/pyproject.toml`, `plugins/yls-yara/pyproject.toml`, `editors/vscode/package.json`
 vim -p yls/version.py pyproject.toml pytest-yls/pyproject.toml plugins/yls-yara/pyproject.toml editors/vscode/package.json
 
