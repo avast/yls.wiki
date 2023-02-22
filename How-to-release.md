@@ -4,11 +4,10 @@
 1. `git pull`
 1. `export PASS=???`
 1. Write the changes to `CHANGELOG.md`
-1. Bump the version in `yls/version.py` file
-1. Bump the version in `pyproject.toml` file
-1. Bump the version in `pytest-yls/pyproject.toml` file
-1. Bump the version in `plugins/yls-yara/pyproject.toml` file
-1. Bump the version in `editors/vscode/package.json` file
+1. Bump the version in `yls/version.py`, `pyproject.toml`, `pytest-yls/pyproject.toml`, `plugins/yls-yara/pyproject.toml`, `editors/vscode/package.json`
+```bash
+vim -p yls/version.py pyproject.toml pytest-yls/pyproject.toml plugins/yls-yara/pyproject.toml editors/vscode/package.json
+```
 1. `poetry publish --build --username __token__ --password $PASS`
 1. Wait until new version of yls is published on the registry (this might take a few minutes). I usually run the following step until the yls is not updated to a correct (new) version
 1. `cd pytest-yls && poetry update yls`
