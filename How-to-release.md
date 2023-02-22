@@ -22,6 +22,7 @@ poetry publish --build --username __token__ --password $PASS
 cd ../..
 
 cd editors/vscode
+rm vscode-yls.vsix # remove old release if present
 yarn vsce package -o vscode-yls.vsix
 # Publish the package via web intreface for vscode marketplace
 export TOKEN=??? # fish: read -x TOKEN
