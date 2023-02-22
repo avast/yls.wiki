@@ -17,7 +17,7 @@ cd ..
 
 cd plugins/yls-yara
 # Wait until new version of yls is published on the registry (this might take a few minutes). I usually run the following step until the yls is not updated to a correct (new) version
-poetry update yls
+poetry add yls@latest --no-cache
 poetry publish --build --username __token__ --password $PASS
 cd ../..
 
