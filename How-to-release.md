@@ -24,7 +24,7 @@ cd ../..
 cd editors/vscode
 rm vscode-yls.vsix # remove old release if present
 yarn vsce package -o vscode-yls.vsix
-# Publish the package via web intreface for vscode marketplace
+# !!! Manual step: Publish the package via web intreface for vscode marketplace !!!
 export TOKEN=??? # fish: read -x TOKEN
 yarn ovsx publish vscode-yls.vsix -p $TOKEN
 cd ../..
