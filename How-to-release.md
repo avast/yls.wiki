@@ -35,4 +35,4 @@ git tag -a v0.1.0 -m "Release v0.1.0"
 git push origin master --tags
 
 # NOTE: Sometimes to make sure that the build working I execute with `--dry-run` and then `rm -rf dist`
-poetry publish --dry-run --build --username __token__ --password $PASS
+# poetry publish --dry-run --build --username __token__ --password $PASS
